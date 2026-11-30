@@ -1,0 +1,71 @@
+body { 
+  background-color: #354f7a;
+  color: #172033;
+  font-family: 'open sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.miniräknare {
+  width: 30%;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: #fff;
+}
+
+h1 {
+  margin: 0 0 1.125rem;
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.hela-miniräknare {
+  display: flex;
+  min-height: 4.75rem;
+  align-items: center;
+  justify-content: right;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: #f1f4f9;
+  font-size: 2.5rem;
+}
+
+.knappar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.625rem;
+}
+
+button {
+  min-height: 3.625rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #e9edf4;
+  color: #172033;
+  font-size: 1.2rem;
+}
+
+button.Funktioner {
+  background: #e3ebff;
+  color: #2453bb;
+  font-weight: 650;
+}
+
+button.Ta-bort {
+  background: #fce8e7;
+  color: #a8322a;
+}
+
+button.Lika-med {
+  grid-column: span 2;
+  background: #315fd1;
+  color: #fff;
+  font-weight: 700;
+}
+
